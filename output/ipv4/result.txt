@@ -1,9 +1,8 @@
 🕘️更新时间,#genre#
-2026-12-04 14:45:13,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv2hd
+2026-12-06 00:03:50,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv2hd
 
 央视频道,#genre#
 CCTV-2,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv2hd
-CCTV-4,https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 
 教育频道,#genre#
 
